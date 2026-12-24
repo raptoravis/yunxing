@@ -9,6 +9,8 @@ Reachable only when you type them (Claude Code: `disable-model-invocation: true`
 - **[new-raw](./new-raw/SKILL.md)**: Capture a raw requirement exactly as given, with no clarification, alignment, or dialogue. Creates a GitHub or GitLab issue so you can paste images, or a local Markdown file as fallback.
 - **[vision](./vision/SKILL.md)**: Send an image to a configured external vision provider when native vision is not available or not sufficient.
 - **[playwright-tester](./playwright-tester/SKILL.md)**: Automated UI testing with Playwright's native runner: explicitly invoked, writes persistent `.spec.ts` regression tests, runs them at zero AI tokens, and fixes failures.
+- **[create-verification-skill](./create-verification-skill/SKILL.md)**: Generate a project-local verification skill and feature map that launch, drive, and prove real app behavior across any language, framework, or platform.
+- **[maintain-verification-skill](./maintain-verification-skill/SKILL.md)**: Audit and update a project's verification skill and feature map through parallel source inspection and a live verification pass.
 
 ## Model-invoked
 

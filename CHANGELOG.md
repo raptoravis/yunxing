@@ -1,5 +1,11 @@
 # yunxing
 
+## 2.2.0
+
+### Minor Changes
+
+- Add three user-invoked skills adapted from `cursor/plugins` (`pstack`): `create-verification-skill` and `maintain-verification-skill` under `engineering/`, plus `in-your-own-words` under `productivity/`, with Chinese trigger descriptions, inlined multi-harness dependency paths, docs pages, and full plugin manifest registration.
+
 ## 2.1.0
 
 ### Minor Changes

@@ -129,6 +129,8 @@ Pick the skills you want and which coding agents to install them on.
 - **[new-raw](./skills/engineering/new-raw/SKILL.md)**: Capture a raw requirement exactly as given, with no clarification or dialogue. Files it as a GitHub or GitLab issue when the matching CLI is available, otherwise as a local Markdown file.
 - **[vision](./skills/engineering/vision/SKILL.md)**: Send an image to a configured external vision provider when native vision is not available or not sufficient.
 - **[playwright-tester](./skills/engineering/playwright-tester/SKILL.md)**: Automated UI testing with Playwright's native runner: explicitly invoked, writes persistent `.spec.ts` regression tests, runs them at zero AI tokens, and fixes failures.
+- **[create-verification-skill](./skills/engineering/create-verification-skill/SKILL.md)**: Generate a project-local verification skill and feature map that launch, drive, and prove real app behavior across any language, framework, or platform.
+- **[maintain-verification-skill](./skills/engineering/maintain-verification-skill/SKILL.md)**: Audit and update a project's verification skill and feature map through parallel source inspection and a live verification pass.
 
 **Model-invoked**
 
@@ -139,6 +141,7 @@ Pick the skills you want and which coding agents to install them on.
 **User-invoked**
 
 - **[cap](./skills/productivity/cap/SKILL.md)**: Commit all changes, push, and walk through pull, merge, resolve, and push again when the remote is ahead.
+- **[in-your-own-words](./skills/productivity/in-your-own-words/SKILL.md)**: Ask the agent to restate your goals and the problem you are trying to solve in its own words.
 
 ## Documentation
 
@@ -148,7 +151,10 @@ Each skill has a human-facing page under [`docs/`](./docs/):
 - [vision](./docs/engineering/vision.md)
 - [report-from-commits](./docs/engineering/report-from-commits.md)
 - [playwright-tester](./docs/engineering/playwright-tester.md)
+- [create-verification-skill](./docs/engineering/create-verification-skill.md)
+- [maintain-verification-skill](./docs/engineering/maintain-verification-skill.md)
 - [cap](./docs/productivity/cap.md)
+- [in-your-own-words](./docs/productivity/in-your-own-words.md)
 
 ## License
 

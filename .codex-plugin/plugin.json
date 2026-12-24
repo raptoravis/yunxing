@@ -1,6 +1,6 @@
 {
   "name": "yunxing",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "Yunxing agent skills: raw requirement capture, external vision, git-history reports, and Playwright UI testing.",
   "author": {
     "name": "raptoravis",
@@ -18,11 +18,14 @@
     "commit"
   ],
   "skills": [
+    "./skills/engineering/create-verification-skill",
+    "./skills/engineering/maintain-verification-skill",
     "./skills/engineering/new-raw",
     "./skills/engineering/playwright-tester",
     "./skills/engineering/report-from-commits",
     "./skills/engineering/vision",
-    "./skills/productivity/cap"
+    "./skills/productivity/cap",
+    "./skills/productivity/in-your-own-words"
   ],
   "interface": {
     "displayName": "Yunxing Skills",

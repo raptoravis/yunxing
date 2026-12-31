@@ -126,6 +126,8 @@ Pick the skills you want and which coding agents to install them on.
 
 **User-invoked**
 
+- **[aim-higher](./skills/engineering/aim-higher/SKILL.md)**: Pursue bold engineering goals: faster code, less code, property tests from bugs, or explicit invariants with proofs or counterexamples, without weakening correctness.
+- **[be-empirical](./skills/engineering/be-empirical/SKILL.md)**: Verify claims through direct observation and measured results, including the exact workflow and boundary conditions the user reported.
 - **[new-raw](./skills/engineering/new-raw/SKILL.md)**: Capture a raw requirement exactly as given, with no clarification or dialogue. Files it as a GitHub or GitLab issue when the matching CLI is available, otherwise as a local Markdown file.
 - **[vision](./skills/engineering/vision/SKILL.md)**: Send an image to a configured external vision provider when native vision is not available or not sufficient.
 - **[playwright-tester](./skills/engineering/playwright-tester/SKILL.md)**: Automated UI testing with Playwright's native runner: explicitly invoked, writes persistent `.spec.ts` regression tests, runs them at zero AI tokens, and fixes failures.
@@ -141,12 +143,14 @@ Pick the skills you want and which coding agents to install them on.
 **User-invoked**
 
 - **[cap](./skills/productivity/cap/SKILL.md)**: Commit all changes, push, and walk through pull, merge, resolve, and push again when the remote is ahead.
-- **[in-your-own-words](./skills/productivity/in-your-own-words/SKILL.md)**: Ask the agent to restate your goals and the problem you are trying to solve in its own words.
+- **[in-your-own-words](./skills/productivity/in-your-own-words/SKILL.md)**: Restate your goals and underlying problem, separate outcomes from proposed solutions, and surface assumptions before implementation.
 
 ## Documentation
 
 Each skill has a human-facing page under [`docs/`](./docs/):
 
+- [aim-higher](./docs/engineering/aim-higher.md)
+- [be-empirical](./docs/engineering/be-empirical.md)
 - [new-raw](./docs/engineering/new-raw.md)
 - [vision](./docs/engineering/vision.md)
 - [report-from-commits](./docs/engineering/report-from-commits.md)

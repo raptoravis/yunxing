@@ -1,0 +1,5 @@
+interface:
+  display_name: "Aim Higher"
+  short_description: "Pursue bold engineering goals without weakening correctness"
+policy:
+  allow_implicit_invocation: false

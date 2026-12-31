@@ -1,0 +1,5 @@
+interface:
+  display_name: "Be Empirical"
+  short_description: "Verify claims with direct observation and measured results"
+policy:
+  allow_implicit_invocation: false

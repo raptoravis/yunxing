@@ -1,5 +1,11 @@
 # yunxing
 
+## 2.3.0
+
+### Minor Changes
+
+- Add the user-invoked aim-higher and be-empirical skills for ambitious engineering improvements and evidence-based verification. Expand in-your-own-words to separate goals from proposed solutions and surface assumptions before implementation.
+
 ## 2.2.0
 
 ### Minor Changes

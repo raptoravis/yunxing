@@ -18,4 +18,7 @@ Reachable only when you type them (Claude Code: `disable-model-invocation: true`
 
 Model- or user-reachable (rich trigger phrasing so the model can reach for them).
 
+- **[improve-codebase-architecture](./improve-codebase-architecture/SKILL.md)**: Review architectural friction with concrete evidence and diagrams, then carry out authorized refactors while preserving supported behavior.
+- **[principle-test-behavior-not-implementation](./principle-test-behavior-not-implementation/SKILL.md)**: Write and review tests that detect broken observable behavior while tolerating changes to private implementation details.
+- **[remove-dead-unused-code](./remove-dead-unused-code/SKILL.md)**: Find and remove dead or unused code with evidence, preserving supported behavior and checking affected entry points.
 - **[report-from-commits](./report-from-commits/SKILL.md)**: Turn git history since an exact date into a copy-pastable, non-technical report grouped by feature, in Chinese.

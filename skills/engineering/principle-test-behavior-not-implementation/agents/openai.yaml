@@ -1,0 +1,5 @@
+interface:
+  display_name: "Test Behavior, Not Implementation"
+  short_description: "Test observable contracts without pinning private internals"
+policy:
+  allow_implicit_invocation: true

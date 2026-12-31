@@ -1,0 +1,5 @@
+interface:
+  display_name: "Improve Codebase Architecture"
+  short_description: "Review architecture and refactor demonstrated design friction"
+policy:
+  allow_implicit_invocation: true

@@ -1,5 +1,11 @@
 # yunxing
 
+## 2.4.0
+
+### Minor Changes
+
+- Add three model-invoked engineering skills: `improve-codebase-architecture` for evidence-based architecture reviews and scoped refactors, `principle-test-behavior-not-implementation` for tests of observable contracts, and `remove-dead-unused-code` for verified cleanup. Include documentation and registration across all supported plugin harnesses.
+
 ## 2.3.0
 
 ### Minor Changes

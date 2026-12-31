@@ -136,6 +136,9 @@ Pick the skills you want and which coding agents to install them on.
 
 **Model-invoked**
 
+- **[improve-codebase-architecture](./skills/engineering/improve-codebase-architecture/SKILL.md)**: Review architectural friction with concrete evidence and diagrams, then carry out authorized refactors while preserving supported behavior.
+- **[principle-test-behavior-not-implementation](./skills/engineering/principle-test-behavior-not-implementation/SKILL.md)**: Write and review tests that detect broken observable behavior while tolerating changes to private implementation details.
+- **[remove-dead-unused-code](./skills/engineering/remove-dead-unused-code/SKILL.md)**: Find and remove dead or unused code with evidence, preserving supported behavior and checking affected entry points.
 - **[report-from-commits](./skills/engineering/report-from-commits/SKILL.md)**: Turn git history since an exact date into a copy-pastable, non-technical report grouped by feature, in Chinese.
 
 ### Productivity
@@ -153,6 +156,9 @@ Each skill has a human-facing page under [`docs/`](./docs/):
 - [be-empirical](./docs/engineering/be-empirical.md)
 - [new-raw](./docs/engineering/new-raw.md)
 - [vision](./docs/engineering/vision.md)
+- [improve-codebase-architecture](./docs/engineering/improve-codebase-architecture.md)
+- [principle-test-behavior-not-implementation](./docs/engineering/principle-test-behavior-not-implementation.md)
+- [remove-dead-unused-code](./docs/engineering/remove-dead-unused-code.md)
 - [report-from-commits](./docs/engineering/report-from-commits.md)
 - [playwright-tester](./docs/engineering/playwright-tester.md)
 - [create-verification-skill](./docs/engineering/create-verification-skill.md)

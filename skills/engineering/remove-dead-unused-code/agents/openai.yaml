@@ -1,0 +1,5 @@
+interface:
+  display_name: "Remove Dead and Unused Code"
+  short_description: "Remove unused code with evidence and behavior checks"
+policy:
+  allow_implicit_invocation: true

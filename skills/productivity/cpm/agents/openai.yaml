@@ -1,0 +1,5 @@
+interface:
+  display_name: "Commit, Push & Merge"
+  short_description: "Commit and push, then merge a feature branch into the default branch"
+policy:
+  allow_implicit_invocation: false

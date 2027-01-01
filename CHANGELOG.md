@@ -1,5 +1,11 @@
 # yunxing
 
+## 2.5.0
+
+### Minor Changes
+
+- Add the user-invoked `cpm` skill to commit and push the current branch, then merge and push the remote default branch when working on a feature branch or worktree. Include documentation and registration across the supported plugin harnesses.
+
 ## 2.4.0
 
 ### Minor Changes

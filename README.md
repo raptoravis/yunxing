@@ -146,6 +146,7 @@ Pick the skills you want and which coding agents to install them on.
 **User-invoked**
 
 - **[cap](./skills/productivity/cap/SKILL.md)**: Commit all changes, push, and walk through pull, merge, resolve, and push again when the remote is ahead.
+- **[cpm](./skills/productivity/cpm/SKILL.md)**: Commit and push the current branch, then merge it into the default branch when working on a feature branch or worktree.
 - **[in-your-own-words](./skills/productivity/in-your-own-words/SKILL.md)**: Restate your goals and underlying problem, separate outcomes from proposed solutions, and surface assumptions before implementation.
 
 ## Documentation
@@ -164,6 +165,7 @@ Each skill has a human-facing page under [`docs/`](./docs/):
 - [create-verification-skill](./docs/engineering/create-verification-skill.md)
 - [maintain-verification-skill](./docs/engineering/maintain-verification-skill.md)
 - [cap](./docs/productivity/cap.md)
+- [cpm](./docs/productivity/cpm.md)
 - [in-your-own-words](./docs/productivity/in-your-own-words.md)
 
 ## License
